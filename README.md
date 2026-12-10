@@ -6,7 +6,7 @@ This repo is where I document projects, tasks and assigments done while learning
 
 Projects and tasks are done per session.
 
-I like to build things, so sometimes I take simple tasks further steps. :) 
+I like to build things, so sometimes I take simple tasks further steps, plus good prjects are good for my portfolio. :) 
 For now the repo's file structure is:
 
 ```
