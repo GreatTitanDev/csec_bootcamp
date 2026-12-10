@@ -36,6 +36,36 @@
             background-color: blueviolet;
             font-style: italic;
         }
+
+        h1 {
+            color:rgb(78, 75, 255);
+            margin-left: 30px;
+        }
+
+        #stud_table {
+            font-family: Arial, Helvetica, sans-serif;
+            border-collapse: collapse;
+            margin-left: 30px;
+            border-radius: 10px;
+        }
+
+        #stud_table td, #stud_table th {
+            border: 1px solid #ddd;
+            padding: 20px;
+        }
+        #stud_table tr:nth-child(even){
+            background-color: #ceffd594;
+        }
+        #stud_table tr:hover {
+            background-color:rgba(221, 148, 255, 0.602);
+        }
+        #stud_table th{
+            padding-top: 12px;
+            padding-bottom: 12px;
+            text-align: left;
+            background-color: darkviolet;
+            color: white;
+        }
     </style>
 </head>
 <body>
@@ -47,7 +77,37 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
+<main class="container">
+    <h1>Students Informaton</h1>
 
-
+    <table id="stud_table">
+        <tr>
+            <th>Students Name</th>
+            <th>Student ID</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>Dr.Tadesse Birru</td>
+            <td>ADW/32132/1</td>
+            <td>1988</td>
+        </tr>
+         <tr>
+            <td>Dj.Geresu Duki</td>
+            <td>ADW/32432/2</td>
+            <td>1987</td>
+        </tr>
+         <tr>
+            <td>Dr.Mengistu</td>
+            <td>ADW/40233/5</td>
+            <td>1990</td>
+        </tr>
+         <tr>
+            <td>Eng.Kumsa Moroda</td>
+            <td>ADW/32132/1</td>
+            <td>1988</td>
+        </tr>
+    </table>
+</main>
+<footer>2026 - Bootcamp project</footer>
 </body>
 </html>
