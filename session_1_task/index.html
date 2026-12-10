@@ -1,73 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task-1: Student Profile</title>
 
     <style>
-        ul {
-            list-style-type: none;
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+
+        nav ul {
+            list-style: none;
             padding: 0;
             margin: 0;
             overflow: hidden;
             background-color: black;
         }
 
-        li {
+        nav li {
             float: left;
         }
 
-        li a {
+        nav li a {
             display: block;
             color: #fff;
             text-decoration: none;
             text-align: center;
-            padding: 14px 16px
+            padding: 14px 16px;
         }
 
-        li a:hover:not(.logo) {
+        nav li a:hover:not(.logo) {
             background-color: #231e1e;
             border-bottom: 3px solid rgb(19, 180, 255);
-            padding: 13px;
+            padding-bottom: 11px;
         }
 
-        .logo {
+        nav .logo {
             background-color: blueviolet;
             font-style: italic;
         }
 
+        main {
+            flex: 1;
+            width: min(1100px, 92%);
+            margin: 0 auto;
+            padding: 20px 0 40px;
+        }
+
         h1 {
-            color:rgb(78, 75, 255);
-            margin-left: 30px;
+            color: rgb(78, 75, 255);
+            margin: 20px 0;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: minmax(280px, 1.4fr) 1fr;
+            gap: 24px;
+            align-items: center;
+            margin-bottom: 28px;
+        }
+
+        .image img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .description {
+            line-height: 1.6;
+            background: #f4f7ff;
+            padding: 20px;
+            border-left: 4px solid blueviolet;
+            border-radius: 8px;
         }
 
         #stud_table {
-            font-family: Arial, Helvetica, sans-serif;
             border-collapse: collapse;
-            margin-left: 30px;
             border-radius: 10px;
+            width: 100%;
         }
 
-        #stud_table td, #stud_table th {
+        #stud_table td,
+        #stud_table th {
             border: 1px solid #ddd;
-            padding: 20px;
+            padding: 16px;
         }
-        #stud_table tr:nth-child(even){
+
+        #stud_table tr:nth-child(even) {
             background-color: #ceffd594;
         }
+
         #stud_table tr:hover {
-            background-color:rgba(221, 148, 255, 0.602);
+            background-color: rgba(221, 148, 255, 0.602);
         }
-        #stud_table th{
-            padding-top: 12px;
-            padding-bottom: 12px;
+
+        #stud_table th {
             text-align: left;
             background-color: darkviolet;
             color: white;
         }
+
+        .contact-form {
+            max-width: 650px;
+            margin-top: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            margin-top: 6px;
+            padding: 10px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            font: inherit;
+        }
+
+        .contact-form textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            margin-top: 14px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            background: blueviolet;
+            color: white;
+            cursor: pointer;
+        }
+
+        footer {
+            margin-top: auto;
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 16px;
+        }
+
+        .table {
+            margin-top: 20px;
+        }
+
+        .courses {
+            margin: 25px 0;
+            padding: 18px 22px;
+            background: #faf7ff;
+            border: 1px solid #e2d6f3;
+            border-radius: 10px;
+        }
+
+        .courses h2 {
+            margin: 0 0 10px;
+            color: blueviolet;
+        }
+
+        .course-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .course-list li {
+            padding: 8px 12px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+        }
+
     </style>
 </head>
+
 <body>
     <nav>
         <ul>
@@ -77,37 +210,80 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
-<main class="container">
-    <h1>Students Informaton</h1>
 
-    <table id="stud_table">
-        <tr>
-            <th>Students Name</th>
-            <th>Student ID</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>Dr.Tadesse Birru</td>
-            <td>ADW/32132/1</td>
-            <td>1988</td>
-        </tr>
-         <tr>
-            <td>Dj.Geresu Duki</td>
-            <td>ADW/32432/2</td>
-            <td>1987</td>
-        </tr>
-         <tr>
-            <td>Dr.Mengistu</td>
-            <td>ADW/40233/5</td>
-            <td>1990</td>
-        </tr>
-         <tr>
-            <td>Eng.Kumsa Moroda</td>
-            <td>ADW/32132/1</td>
-            <td>1988</td>
-        </tr>
-    </table>
-</main>
-<footer>2026 - Bootcamp project</footer>
+    <main class="container">
+        <h1>Students Information</h1>
+
+        <section class="profile">
+            <div class="image">
+                <img src="img/adwa_school.png" alt="Adawa school students">
+            </div>
+            <div class="description">
+                <h2>About the Students</h2>
+                <p>
+                    These students are members of the Adawa Military School who fought in Adawa war.
+                </p>
+            </div>
+        </section>
+
+        <div class="table" id="courses">
+            <table id="stud_table">
+                <tr>
+                    <th>Students Name</th>
+                    <th>Student ID</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>Dr. Tadesse Birru</td>
+                    <td>ADW/32132/1</td>
+                    <td>1888</td>
+                </tr>
+                <tr>
+                    <td>Dj. Geresu Duki</td>
+                    <td>ADW/32432/2</td>
+                    <td>1887</td>
+                </tr>
+                <tr>
+                    <td>Dr. Abba Jifar</td>
+                    <td>ADW/40233/5</td>
+                    <td>1890</td>
+                </tr>
+                <tr>
+                    <td>Eng. Kumsa Moroda</td>
+                    <td>ADW/32132/1</td>
+                    <td>1888</td>
+                </tr>
+            </table>
+        </div>
+
+        <section class="courses">
+            <h2>Courses</h2>
+            <ul class="course-list">
+                <li>Surprise attack &amp; </li>
+                <li>Gorilla fight</li>
+                <li>Tactical retreat</li>
+                <li>Arrow throw &amp; Run for your king's life</li>
+            </ul>
+        </section>
+
+        <form class="contact-form" id="contact">
+            <h2>Contact Us</h2>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write a message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Bootcamp project</p>
+    </footer>
 </body>
+
 </html>
