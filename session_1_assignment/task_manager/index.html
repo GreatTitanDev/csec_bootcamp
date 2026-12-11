@@ -1,81 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task Manager</title>
 </head>
+
 <body>
-<header>
-    <h1>Task Manager</h1>
+    <header>
+        <h1>Task Manager</h1>
 
-    <nav>
-        <ul>
-            <li><a href="#dashboard">Dashboard</a></li>
-            <li><a href="#tasks">My Tasks</a></li>
-            <li><a href="#categories">Categories</a></li>
-            <li><a href="#about">About</a></li>
-        </ul>
-    </nav>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#tasks">My Tasks</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
 
-    <section>
-        <h2>Welcome to the Task Manager</h2>
-        <p>Manage your tasks and stay organized.</p>
-    </section>
+        <section>
+            <h2>Welcome to the Task Manager</h2>
+            <p>Manage your tasks and stay organized.</p>
+        </section>
 
-    <main>
-        <h2>Dashboard</h2>
+        <main>
+            <h2>Dashboard</h2>
 
-        <article>
-            <h3>Total Tasks</h3>
-            <p>5</p>
-        </article>
+            <article>
+                <h3>Total Tasks</h3>
+                <p>5</p>
+            </article>
 
-        <article>
-            <h3>Completed Tasks</h3>
-            <p>7</p>
-        </article>
+            <article>
+                <h3>Completed Tasks</h3>
+                <p>7</p>
+            </article>
 
-        <article>
-            <h3>Pending Tasks</h3>
-            <p>5</p>
-        </article>
+            <article>
+                <h3>Pending Tasks</h3>
+                <p>5</p>
+            </article>
 
-        <article>
-            <h3>Overdue Tasks</h3>
-            <p>3</p>
-        </article>
+            <article>
+                <h3>Overdue Tasks</h3>
+                <p>3</p>
+            </article>
 
-        <section id="create_form"></section>
-        <h2>Create New Task</h2>
+            <section id="create_form"></section>
+            <h2>Create New Task</h2>
 
-        <form action="#" method="POST">
-            <fieldset>
-                <legend>Task Details</legend>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Task Details</legend>
 
-                <label for="task-title">Task Title:</label>
-                <input type="text" id="task-title" name="task-title" required>
+                    <label for="task-title">Task Title:</label>
+                    <input type="text" id="task-title" name="task-title" required>
 
-                <label for="description">Description:</label>
-                <textarea id="description" name="description" placeholder="Enter task description..." required></textarea>
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description" placeholder="Enter task description..."
+                        required></textarea>
 
-                <label for="due-date">Due Date:</label>
-                <input type="date" id="due-date" name="due-date" required>
-                
-                <label for="priority">Priority:</label>
-                <select id="priority" name="priority" required>
-                    <option value="">Select priority</option>
-                    <option value="low">Low</option>
-                    <option value="medium">Medium</option>
-                    <option value="high">High</option>
-                </select>
+                    <label for="due-date">Due Date:</label>
+                    <input type="date" id="due-date" name="due-date" required>
 
-                <button type="submit">Create Task</button>
-            </fieldset>
-        </form>
-    </main>
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority" required>
+                        <option value="">Select priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <label for="category">Category:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select category</option>
+                        <option value="personal">Personal</option>
+                        <option value="education">Education</option>
+                        <option value="work">Work</option>
+                        <option value="health">Health</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="status">Status:</label>
+                    <select id="status" name="status" required>
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+
+                    <input type="checkbox" id="reminder" name="reminder">
+                    <label for="reminder">Enable task reminder</label>
+
+                    <button type="submit">Create Task</button>
+                </fieldset>
+            </form>
+        </main>
 
 
-  </header>  
+    </header>
 </body>
+
 </html>
