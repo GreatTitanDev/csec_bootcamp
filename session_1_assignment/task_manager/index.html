@@ -47,6 +47,32 @@
         </article>
 
         <section id="create_form"></section>
+        <h2>Create New Task</h2>
+
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>Task Details</legend>
+
+                <label for="task-title">Task Title:</label>
+                <input type="text" id="task-title" name="task-title" required>
+
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" placeholder="Enter task description..." required></textarea>
+
+                <label for="due-date">Due Date:</label>
+                <input type="date" id="due-date" name="due-date" required>
+                
+                <label for="priority">Priority:</label>
+                <select id="priority" name="priority" required>
+                    <option value="">Select priority</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <button type="submit">Create Task</button>
+            </fieldset>
+        </form>
     </main>
 
 
