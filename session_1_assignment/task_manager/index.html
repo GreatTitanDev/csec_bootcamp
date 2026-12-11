@@ -232,6 +232,41 @@
                     <p>Activities that do not belong to the categories above.</p>
                 </article>
             </section>
+
+            <section id="task-filter">
+                <h2>Search and Filter Tasks</h2>
+
+                <form action="#" method="get">
+                    <p>
+                        <label for="search-task">Search by task name:</label>
+                        <input type="search" id="search-task" name="search" placeholder="Search tasks...">
+                    </p>
+
+                    <p>
+                        <label for="filter-category">Filter by category:</label>
+                        <select id="filter-category" name="category">
+                            <option value="">All Categories</option>
+                            <option value="personal">Personal</option>
+                            <option value="education">Education</option>
+                            <option value="work">Work</option>
+                            <option value="health">Health</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="filter-status">Filter by status:</label>
+                        <select id="filter-status" name="status">
+                            <option value="">All Statuses</option>
+                            <option value="pending">Pending</option>
+                            <option value="in-progress">In Progress</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </p>
+
+                    <button type="submit">Search Tasks</button>
+                </form>
+            </section>
 </body>
 
 </html>
