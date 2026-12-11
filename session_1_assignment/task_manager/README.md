@@ -1,6 +1,6 @@
 # Task Manager
 
-A simple personal task manager built with HTML5 as part of an HTML bootcamp practical assignment.
+A simple personal task manager built with HTML5 as part of CSEC HTML bootcamp practical assignment.
 
 ## Features
 
