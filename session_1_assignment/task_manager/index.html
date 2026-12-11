@@ -48,58 +48,70 @@
                 <p>3</p>
             </article>
 
-            <section id="create_form"></section>
-            <h2>Create New Task</h2>
+            <section id="create-task">
+                <h2>Create New Task</h2>
 
-            <form action="#" method="POST">
-                <fieldset>
-                    <legend>Task Details</legend>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Task Information</legend>
 
-                    <label for="task-title">Task Title:</label>
-                    <input type="text" id="task-title" name="task-title" required>
+                        <p>
+                            <label for="task-title">Task Title:</label>
+                            <input type="text" id="task-title" name="task-title" placeholder="Enter task title"
+                                required>
+                        </p>
 
-                    <label for="description">Description:</label>
-                    <textarea id="description" name="description" placeholder="Enter task description..."
-                        required></textarea>
+                        <p>
+                            <label for="description">Description:</label>
+                            <textarea id="description" name="description" rows="4"
+                                placeholder="Describe your task"></textarea>
+                        </p>
 
-                    <label for="due-date">Due Date:</label>
-                    <input type="date" id="due-date" name="due-date" required>
+                        <p>
+                            <label for="due-date">Due Date:</label>
+                            <input type="date" id="due-date" name="due-date" required>
+                        </p>
 
-                    <label for="priority">Priority:</label>
-                    <select id="priority" name="priority" required>
-                        <option value="">Select priority</option>
-                        <option value="low">Low</option>
-                        <option value="medium">Medium</option>
-                        <option value="high">High</option>
-                    </select>
+                        <p>
+                            <label for="priority">Priority:</label>
+                            <select id="priority" name="priority" required>
+                                <option value="">Select priority</option>
+                                <option value="low">Low</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </p>
 
-                    <label for="category">Category:</label>
-                    <select id="category" name="category" required>
-                        <option value="">Select category</option>
-                        <option value="personal">Personal</option>
-                        <option value="education">Education</option>
-                        <option value="work">Work</option>
-                        <option value="health">Health</option>
-                        <option value="other">Other</option>
-                    </select>
+                        <p>
+                            <label for="category">Category:</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select category</option>
+                                <option value="personal">Personal</option>
+                                <option value="education">Education</option>
+                                <option value="work">Work</option>
+                                <option value="health">Health</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </p>
 
-                    <label for="status">Status:</label>
-                    <select id="status" name="status" required>
-                        <option value="pending">Pending</option>
-                        <option value="in-progress">In Progress</option>
-                        <option value="completed">Completed</option>
-                    </select>
+                        <p>
+                            <label for="status">Status:</label>
+                            <select id="status" name="status" required>
+                                <option value="pending">Pending</option>
+                                <option value="in-progress">In Progress</option>
+                                <option value="completed">Completed</option>
+                            </select>
+                        </p>
 
-                    <input type="checkbox" id="reminder" name="reminder">
-                    <label for="reminder">Enable task reminder</label>
+                        <p>
+                            <input type="checkbox" id="reminder" name="reminder">
+                            <label for="reminder">Enable task reminder</label>
+                        </p>
 
-                    <button type="submit">Create Task</button>
-                </fieldset>
-            </form>
-        </main>
-
-
-    </header>
+                        <button type="submit">Submit Task</button>
+                    </fieldset>
+                </form>
+            </section>
 </body>
 
 </html>
