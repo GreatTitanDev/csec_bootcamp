@@ -10,4 +10,4 @@ A simple personal task manager built with HTML5 as part of CSEC HTML bootcamp pr
 - Task categories
 - Search and filtering controls
 
-- Only HTML5 used for the webpage
+- Added styling using CSS
